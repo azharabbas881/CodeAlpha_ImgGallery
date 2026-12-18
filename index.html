@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Curated Gallery</h1>
+        <nav
+          class="filter-buttons"
+          id="filterButtons"
+          aria-label="Gallery category filters"
+        >
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+          <button class="filter-btn" data-filter="architecture">
+            Architecture
+          </button>
+          <button class="filter-btn" data-filter="travel">Travel</button>
+        </nav>
+      </header>
+
+      <main class="gallery-grid" id="galleryGrid">
+        <article class="gallery-item" data-category="nature">
+          <img
+            src="Images/Misty Forest Valley.jpg"
+            alt="Misty Forest Valley"
+            loading="lazy"
+          />
+          <div class="overlay">
+            <h3>Misty Forest Valley</h3>
+            <span>Nature</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+          <img
+            src="Images/Modern City Skyline.jpg"
+            alt="Modern City Skyline"
+            loading="lazy"
+          />
+          <div class="overlay">
+            <h3>Modern City Skyline</h3>
+            <span>Architecture</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="travel">
+          <img src="Images/River Gorge.jpg" alt="River Gorge" loading="lazy" />
+          <div class="overlay">
+            <h3>River Gorge</h3>
+            <span>Travel</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="nature">
+          <img
+            src="Images/Alpine Mountain Peak.jpg"
+            alt="Alpine Mountain Peak"
+            loading="lazy"
+          />
+          <div class="overlay">
+            <h3>Alpine Mountain Peak</h3>
+            <span>Nature</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+          <img
+            src="Images/Glass Facade.jpg"
+            alt="Glass Facade"
+            loading="lazy"
+          />
+          <div class="overlay">
+            <h3>Glass Facade</h3>
+            <span>Architecture</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="travel">
+          <img src="Images/Snowy Ridge.jpg" alt="Snowy Ridge" loading="lazy" />
+          <div class="overlay">
+            <h3>Snowy Ridge</h3>
+            <span>Travel</span>
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+    >
+      <button class="close-btn" id="closeBtn" aria-label="Close lightbox">
+        &times;
+      </button>
+      <button
+        class="lightbox-btn prev-btn"
+        id="prevBtn"
+        aria-label="Previous image"
+      >
+        &#10094;
+      </button>
+
+      <figure class="lightbox-content">
+        <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+        <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+      </figure>
+
+      <button
+        class="lightbox-btn next-btn"
+        id="nextBtn"
+        aria-label="Next image"
+      >
+        &#10095;
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
